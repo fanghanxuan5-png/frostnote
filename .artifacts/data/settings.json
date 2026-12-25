@@ -1,0 +1,17 @@
+{
+  "fontFamily": "Microsoft YaHei UI",
+  "fontSize": 15,
+  "lineHeight": 24,
+  "glassMode": "solid",
+  "autoStart": true,
+  "showCompleted": true,
+  "placement": {
+    "left": 1972,
+    "top": 446,
+    "width": 360,
+    "height": 720
+  },
+  "apiEnabled": true,
+  "apiPort": 5117,
+  "apiToken": "27843f6219de4b3ba483172cf6e13cce"
+}

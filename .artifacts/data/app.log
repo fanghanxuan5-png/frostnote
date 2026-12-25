@@ -1,0 +1,41 @@
+2026-11-03 09:27:55.027 加载完成：0 条，玻璃=acrylic，字体=Microsoft YaHei UI 14px
+2026-11-03 09:27:55.535 托盘图标添加失败 err=5 hwnd=0x909F2 hIcon=0x820C57 cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:27:55.570 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:28:06.122 检测到外部修改 notes.json，同步进内存
+2026-11-03 09:28:06.126 notes.json 解析失败，保持内存不变: The JSON value could not be converted to System.Collections.Generic.List`1[FrostNote.App.Core.NoteItem]. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+2026-11-03 09:28:06.126 检测到外部修改 notes.json，同步进内存
+2026-11-03 09:28:06.127 notes.json 解析失败，保持内存不变: The JSON value could not be converted to System.Collections.Generic.List`1[FrostNote.App.Core.NoteItem]. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+2026-11-03 09:29:54.981 notes.json 解析失败，保持内存不变: The JSON value could not be converted to System.Collections.Generic.List`1[FrostNote.App.Core.NoteItem]. Path: $ | LineNumber: 0 | BytePositionInLine: 1.
+2026-11-03 09:29:54.992 加载完成：0 条，玻璃=acrylic，字体=Microsoft YaHei UI 14px
+2026-11-03 09:29:55.470 托盘图标添加失败 err=5 hwnd=0x330CAA hIcon=0x11280999 cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:29:55.507 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:29:55.531 已生成本地接口令牌
+2026-11-03 09:29:55.541 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:30:05.641 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:31:01.743 加载完成：6 条，玻璃=acrylic，字体=Consolas 16px
+2026-11-03 09:31:01.748 AutoStart.Set 失败: Requested registry access is not allowed.
+2026-11-03 09:31:01.748 开机自启已对账：settings=True，注册表现状=False → 写入后=False
+2026-11-03 09:31:02.203 托盘图标添加失败 err=5 hwnd=0x40C1C hIcon=0x7C408AF cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:31:02.233 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:31:02.256 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:32:00.615 加载完成：6 条，玻璃=acrylic，字体=Consolas 16px
+2026-11-03 09:32:00.620 AutoStart.Set 失败: Requested registry access is not allowed.
+2026-11-03 09:32:00.621 开机自启已对账：settings=True，注册表现状=False → 写入后=False
+2026-11-03 09:32:01.083 托盘图标添加失败 err=5 hwnd=0x1C0D00 hIcon=0x1AC0B4F cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:32:01.115 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:32:01.137 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:32:28.841 加载完成：6 条，玻璃=acrylic，字体=Consolas 16px
+2026-11-03 09:32:28.849 AutoStart.Set 失败: Security_RegistryPermission
+2026-11-03 09:32:28.850 开机自启已对账：settings=True，注册表现状=False → 写入后=False
+2026-11-03 09:32:29.349 托盘图标添加失败 err=5 hwnd=0x1609B0 hIcon=0x5980BCB cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:32:29.387 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:32:29.417 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:33:10.448 加载完成：0 条，玻璃=acrylic，字体=Consolas 16px
+2026-11-03 09:33:10.457 AutoStart.Set 失败: Security_RegistryPermission
+2026-11-03 09:33:10.458 开机自启已对账：settings=True，注册表现状=False → 写入后=False
+2026-11-03 09:33:10.920 托盘图标添加失败 err=5 hwnd=0x1E0994 hIcon=0x42409AD cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data\app.ico exists=True
+2026-11-03 09:33:10.958 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:33:10.989 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:33:15.689 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:33:43.151 玻璃已应用 mode=mica type=2 ok=True
+2026-11-03 09:33:46.238 玻璃已应用 mode=solid type=1 ok=True

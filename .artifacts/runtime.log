@@ -1,0 +1,12 @@
+09:15:41.133 B: CompositionTarget 为空
+09:15:41.146 variant=B glass=acrylic
+09:15:41.258 B: BackgroundColor = Transparent
+09:15:41.261 SetBackdropType(3) => True
+09:15:44.838 B: CompositionTarget 为空
+09:15:44.856 variant=B glass=mica
+09:15:45.007 B: BackgroundColor = Transparent
+09:15:45.011 SetBackdropType(2) => True
+09:16:02.873 B: CompositionTarget 为空
+09:16:02.886 variant=B glass=acrylic
+09:16:02.999 B: BackgroundColor = Transparent
+09:16:03.002 SetBackdropType(3) => True

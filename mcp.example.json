@@ -1,0 +1,13 @@
+{
+  "_说明": "把这一段合并进 DSH / 任何 MCP 客户端的配置文件即可。路径按你自己的发布位置改。",
+  "mcpServers": {
+    "frostnote": {
+      "command": "D:\\MainCodes\\frostnote\\dist\\frostnote-mcp\\frostnote-mcp.exe",
+      "args": [],
+      "env": {
+        "_FROSTNOTE_TOKEN": "留空则自动从 %APPDATA%\\FrostNote\\settings.json 读取",
+        "_FROSTNOTE_DATA": "留空则用 %APPDATA%\\FrostNote"
+      }
+    }
+  }
+}

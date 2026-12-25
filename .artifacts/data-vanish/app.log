@@ -1,0 +1,10 @@
+2026-11-03 09:40:08.319 加载完成：0 条，玻璃=acrylic，字体=Microsoft YaHei UI 14px
+2026-11-03 09:40:08.843 托盘图标添加失败 err=5 hwnd=0x260994 hIcon=0x58D0A31 cbSize=976 icon=D:\MainCodes\frostnote\.artifacts\data-vanish\app.ico exists=True
+2026-11-03 09:40:08.889 玻璃已应用 mode=acrylic type=3 ok=True
+2026-11-03 09:40:08.950 已生成本地接口令牌
+2026-11-03 09:40:08.962 本地接口已监听 http://127.0.0.1:5117/
+2026-11-03 09:40:28.685 Add 18860c98（41 字）→ 1 条
+2026-11-03 09:40:28.976 Flush 1 条 → notes.json（224 字节）
+2026-11-03 09:40:40.236 Add 61733264（5 字）→ 2 条
+2026-11-03 09:40:40.490 Flush 2 条 → notes.json（411 字节）
+2026-11-03 09:43:07.878 玻璃已应用 mode=solid type=1 ok=True
